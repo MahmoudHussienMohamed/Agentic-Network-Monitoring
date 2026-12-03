@@ -149,6 +149,3 @@ A sample of the multi-agent processing flow:
   }
 }
 ```
-
----
-*University Project for Pre-Master Degree (Advanced Cryptocurrency & Security)*
